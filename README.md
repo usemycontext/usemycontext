@@ -1,12 +1,13 @@
 # UseMyContext
 
-Your personal context for every AI. Keep one profile of who you are and what you are working on, plus
-the files that matter, at [usemycontext.ai](https://usemycontext.ai), and the AI you use reads it over
-MCP. **You approve every update:** an AI can only suggest a change, and nothing lands until you say yes.
+One context. Every AI app. Keep who you are, what you are working on, your files and your calendar in
+one place at [usemycontext.ai](https://usemycontext.ai), and take it into Claude, ChatGPT, Cursor,
+Gemini CLI and more. Every AI reads it read-only, and you revoke any app in one click. **You stay in
+control:** your setup answers save to your profile; anything else an AI suggests waits until you say yes.
 
 ## One-click install
 
-- **ChatGPT:** [Install in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6a62cbc0ff488191890ba6370456e73e), then sign in with your email and the code we send.
+- **ChatGPT:** [Install in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6a62cbc0ff488191890ba6370456e73e), then sign in with your email and the code we send. Then start a message with `@UseMyContext`.
 - **Claude:** [Open in the Claude Directory](https://claude.ai/directory/connectors/usemycontext) and click Connect.
 
 ## Coding tools
@@ -28,16 +29,21 @@ the browser, no API key to copy. Every client step is in the [docs](https://usem
 
 - **Projects with their own @handle.** Each project has its own profile, facts and files, and a
   permanent @handle any AI can use to address it, private or public.
+- **Calendar.** Upload an .ics file or paste a private calendar link that refreshes daily (Google
+  Calendar coming).
+- **Your files, wherever they live.** Dropbox on every plan; Google Drive, kDrive and Notion on Premium
+  or Team. Screenshots are read as text.
 - **Share My Context.** Share one project's curated profile with someone else, and revoke it any time.
 - **You stay in control.** AI access leaves a record in your activity feed, and you can revoke any AI
   from one page; revoking is enforced on the server.
 
 ## Plans
 
-| Plan | Projects | Storage per project |
+| Plan | Projects | Storage |
 |---|---|---|
-| Free | 2 | 20MB |
-| Premium, $20/month | 10 | 100MB |
+| Free | 2 | 20 MB per project (40 MB across 2 projects) |
+| Premium, $20/month | 10 | 100 MB per project (1 GB across 10 projects) |
+| Team, $100/month flat | up to 20 seats | 250 MB shared team project |
 
 **Try it first, no signup:** sign in at [usemycontext.ai](https://usemycontext.ai) as
 `demo@usemycontext.ai` with code `424242`, a shared, read-only demo account.
