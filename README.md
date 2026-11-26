@@ -1,6 +1,6 @@
 # UseMyContext
 
-One context. Every AI app. Keep who you are, what you are working on, your files and your calendar in
+Own your context, for every AI app. Keep who you are, what you are working on, your files and your calendar in
 one place at [usemycontext.ai](https://usemycontext.ai), and take it into Claude, ChatGPT, Cursor,
 Gemini CLI and more. Every AI reads it read-only, and you revoke any app in one click. **You stay in
 control:** your setup answers save to your profile; anything else an AI suggests waits until you say yes.
