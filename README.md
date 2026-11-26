@@ -2,8 +2,9 @@
 
 Own your context, for every AI app. Keep who you are, what you are working on, your files and your calendar in
 one place at [usemycontext.ai](https://usemycontext.ai), and take it into Claude, ChatGPT, Cursor,
-Gemini CLI and more. Every AI reads it read-only, and you revoke any app in one click. **You stay in
-control:** your setup answers save to your profile; anything else an AI suggests waits until you say yes.
+Gemini CLI and more. Every AI reads it read-only, and with one click you revoke any app you connected
+by signing in. **You stay in control:** your setup answers save to your profile; anything else an AI
+suggests waits until you say yes.
 
 ## One-click install
 
@@ -13,7 +14,7 @@ control:** your setup answers save to your profile; anything else an AI suggests
 ## Coding tools
 
 - **[Claude Code](https://github.com/anthropics/claude-code):** `/plugin marketplace add usemycontext/claude-code-plugin`, then `/plugin install usemycontext@usemycontext` ([plugin](https://github.com/usemycontext/claude-code-plugin))
-- **[Cursor](https://cursor.com):** add the server below to `~/.cursor/mcp.json` ([plugin](https://github.com/usemycontext/cursor-plugin))
+- **[Cursor](https://cursor.com):** the Add to Cursor button on the Connect page at [usemycontext.ai](https://usemycontext.ai), or add the server below to `~/.cursor/mcp.json` (our plugin is coming)
 - **[OpenCode](https://github.com/anomalyco/opencode):** a `remote` server in `opencode.json` ([plugin](https://github.com/usemycontext/opencode-plugin))
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli):** `gemini extensions install https://github.com/usemycontext/gemini-cli-extension`
 
