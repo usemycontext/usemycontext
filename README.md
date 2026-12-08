@@ -30,10 +30,13 @@ the browser, no API key to copy. Every client step is in the [docs](https://usem
 
 - **Projects with their own @handle.** Each project has its own profile, facts and files, and a
   permanent @handle any AI can use to address it, private or public.
-- **Calendar.** Upload an .ics file or paste a private calendar link that refreshes daily (Google
-  Calendar coming).
-- **Your files, wherever they live.** Dropbox on every plan; Google Drive, kDrive and Notion on Premium
-  or Team. Screenshots are read as text.
+- **Calendar.** Upload an .ics file or paste a private calendar link that refreshes daily: Apple,
+  Google, Microsoft Outlook, Proton, Zoho and others (Google Calendar sign-in coming).
+- **Your clouds, read where they are.** Connect Dropbox, Google Drive, kDrive or Notion and your AI
+  reads the folders, files and pages you choose, on every plan, Free included. Nothing is moved, and
+  we never change anything in your cloud ([what each cloud covers](https://usemycontext.ai/docs/clouds)).
+- **Your files.** Upload a file, or copy one in: from Dropbox on every plan; from Google Drive, kDrive
+  and Notion on Premium or Team. Screenshots are read as text.
 - **Share My Context.** Share one project's curated profile with someone else, and revoke it any time.
 - **You stay in control.** AI access leaves a record in your activity feed, and you can revoke any AI
   from one page; revoking is enforced on the server.
