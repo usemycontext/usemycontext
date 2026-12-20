@@ -35,8 +35,8 @@ the browser, no API key to copy. Every client step is in the [docs](https://usem
 - **Your clouds, read where they are.** Connect Dropbox, Google Drive, kDrive or Notion and your AI
   reads the folders, files and pages you choose, on every plan, Free included. Nothing is moved, and
   we never change anything in your cloud ([what each cloud covers](https://usemycontext.ai/docs/clouds)).
-- **Your files.** Upload a file, or copy one in: from Dropbox on every plan; from Google Drive, kDrive
-  and Notion on Personal and Business. Screenshots are read as text.
+- **Your files.** Upload a file, or copy one in: from Dropbox, Google Drive, kDrive
+  and Notion, on every plan. Screenshots are read as text.
 - **Share My Context.** Share one project's curated context with someone else, and revoke it any time.
 - **You stay in control.** AI access leaves a record in your activity feed, and you can revoke any AI
   from one page; revoking is enforced on the server.
